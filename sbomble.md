@@ -5,8 +5,7 @@ title: sbomble
 
 # sbomble
 
-*sbomble* is our tool platform for SBOM (and more general software supply chain security) management.  **This page is a placeholder** -- the software will be released soon (expected end of year 2026), and the link to the repository will appear here. 
+*sbomble* is our tool platform for SBOM (and more general software supply chain security) management. 
 
-
-![sbomble](img/sbomble.png)
+[https://github.com/ssc-fort/sbomble/](https://github.com/ssc-fort/sbomble/)
 
