@@ -7,6 +7,19 @@ title: news
 
 Follow our project on [LinkedIn](https://www.linkedin.com/company/ssc-fort) !
 
+
+### 3 Dec 26: SANER'27 Paper Accepted
+
+Our paper *Chenye Ni, Valerio Terragni, Jens Dietrich, Elliott Wen: Independent Rebuilding of Rust Crates: An Empirical Study*
+has been accepted for [SANER'27](https://conf.researchr.org/home/saner-2027). 
+
+### 1 Dec 26: The First
+
+The [First New Zealand Symposium on Software Supply Chain Security](https://ssc-fort.github.io/symposium26.html) organised by the team was a great success, with ca 50 people attending in person or via zoom, many from industry and government agencies.  Special thanks to our fantastic keynote speakers  Laurie Williams and Cristina Cifuentes ! 
+
+![Symposium26](img/symposium26.jpg)
+
+
 ### 5 Nov 26: Andrew Lensen receives 2026 Cooper Award
 
 Congratulations to Andrew Lensen, who has received the 2026 Cooper Award from Royal Society Te Apārangi.
