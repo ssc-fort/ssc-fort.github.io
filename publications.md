@@ -7,6 +7,10 @@ title: publications
 
 [this includes some relevant work completed before the project started]
 
+### 2027
+
+- **Chenye Ni**, **Valerio Terragni**, **Jens Dietrich** and  **Elliott Wen**: Independent Rebuilding of Rust Crates: An Empirical Study. SANER'27 (accepted)
+
 ### 2026
 
 - **Lisa Patterson**, **Stephen MacDonell**, **Jens Dietrich**, and **Kelly Blincoe**: Software Supply Chain Security Readiness: New Zealand and its Asia-Pacific Neighbours. APSEC 2026.
