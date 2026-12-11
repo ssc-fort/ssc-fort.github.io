@@ -7,6 +7,14 @@ title: news
 
 Follow our project on [LinkedIn](https://www.linkedin.com/company/ssc-fort) !
 
+### 11 Dec 26: Welcoming Cristina Cifuentes to the Advisory Board
+
+We are delighted to welcome Cristina Cifuentes to our [Advisory Board](advisoryboard.html), following Paddy Krishnan's retirement. Cristina recently delivered the keynote *Software Supply Chain in the Age of AI* at our [First New Zealand Symposium on Software Supply Chain Security](symposium26.html).
+
+Cristina is an Adjunct Professor at The University of Queensland, working in software assurance. She previously served as Vice President of Oracle's Software Assurance organisation and was the founding Director of Oracle Labs Australia. Her background spans program analysis and application security, including pioneering research in binary decompilation and leading the development of the Oracle Parfait static analysis tool.
+
+We warmly thank Paddy for his contributions to the project and his service on the Advisory Board, and wish him a happy retirement. Welcome aboard, Cristina!
+
 
 ### 3 Dec 26: SANER'27 Paper Accepted
 
