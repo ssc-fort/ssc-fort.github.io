@@ -9,6 +9,7 @@ title: publications
 
 ### 2027
 
+- **Maryam Masoudian**, **Valerio Terragni**, and **Kelly Blincoe**: Repairing Behavioral Breaking Changes: The Missing Link in Supply Chain Security. ChainSEC'27 (accepted)
 - **Chenye Ni**, **Valerio Terragni**, **Jens Dietrich** and  **Elliott Wen**: Independent Rebuilding of Rust Crates: An Empirical Study. SANER'27 (accepted)
 
 ### 2026
