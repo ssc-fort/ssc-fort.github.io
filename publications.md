@@ -9,6 +9,7 @@ title: publications
 
 ### 2027
 
+- **Shawn Rasheed**, **Elliott Wen**, **Chenye Ni**, **Jens Dietrich**: Lost in Traversals: Uncontrolled Resource Consumption in the Wild. (submitted) [[preprint]](https://arxiv.org/abs/2612.25497)
 - **Chenye Ni**, **Jens Dietrich**, **Elliott Wen**: Keep Me Updated: An Empirical Study of Third-Party Dependencies in Unity Games. (submitted) [[preprint]](https://arxiv.org/abs/2612.21120)
 - **Maryam Masoudian**, **Valerio Terragni**, and **Kelly Blincoe**: Repairing Behavioral Breaking Changes: The Missing Link in Supply Chain Security. ChainSEC'27 (accepted)
 - **Chenye Ni**, **Valerio Terragni**, **Jens Dietrich** and  **Elliott Wen**: Independent Rebuilding of Rust Crates: An Empirical Study. SANER'27 (accepted)
