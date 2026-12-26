@@ -9,6 +9,7 @@ title: publications
 
 ### 2027
 - **Maryam Masoudian**, **Jens Dietrich**, and **Valerio Terragni**: BUMPTRIAGE: Agentic Probes and Migration Mutants for Triaging Dependency Updates. ICSE-NIER'27 (accepted)
+- **Xiang Guo, Timothée Riom, Shawn Rasheed, Elliott Wen, Heitor Murilo Gomes, Jens Dietrich**: Watch this Space: Benchmarking Security Tools for AI Model Integration. (submitted) [[preprint](https://arxiv.org/abs/2612.31881)]
 - **Shawn Rasheed**, **Elliott Wen**, **Chenye Ni**, **Jens Dietrich**: Lost in Traversals: Uncontrolled Resource Consumption in the Wild. (submitted) [[preprint]](https://arxiv.org/abs/2612.25497)
 - **Chenye Ni**, **Jens Dietrich**, **Elliott Wen**: Keep Me Updated: An Empirical Study of Third-Party Dependencies in Unity Games. (submitted) [[preprint]](https://arxiv.org/abs/2612.21120)
 - **Maryam Masoudian**, **Valerio Terragni**, and **Kelly Blincoe**: Repairing Behavioral Breaking Changes: The Missing Link in Supply Chain Security. ChainSEC'27 (accepted)
